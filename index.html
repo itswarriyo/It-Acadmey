@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub</title>
+    <link rel="icon" href="./Img Container/it8.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+
+<body>
+  
+    <!------------------Topper-------------->
+
+    <a id="toppper" href="#homeSction">&uarr;</a>
+    <a onclick="showFcart()" id="favourite"><i class="fa-solid fa-heart"></i></a>
+
+    <!-- /* ---------------Show favourite container-------------------- */ -->
+
+    <aside id="favouriteContainer">
+        <main id="favouriteMain">
+            <h1>Your Favourite Course</h1>
+
+            <span onclick="removeFcart()" id="favouriteCloser"><i class="fa-solid fa-right-from-bracket"></i></span>
+
+        </main>
+    </aside>
+
+    <div id="messContainer">
+        <h3 id="showMess"> </h3>
+    </div>
+    <!------------------Header Section-------------->
+
+
+    <header id="headerSection">
+        <nav>
+            <ul>
+                <li><img loading="lazy" src="./Img Container/it logo.png" alt="itLogo"></li>
+            </ul>
+
+            <ul id="menueList">
+                <li><a href="#homeSction">Home</a></li>
+                <li><a href="#blogSection">Blogs</a></li>
+                <li><a href="#courseSection">Courses</a></li>
+                <li><a href="#contactSection">Contact</a></li>
+                <li><a style="cursor: pointer;" onclick="showAddvantagesLi()">Advantages</a>
+                <li><a href="#aboutSect">About</a></li>
+            </ul>
+
+            <span id="menueBar" onclick="showmenue()"> &#9776;</span>
+            <ul>
+                <li>
+                    <button><a style="color: rgb(0, 0, 0); text-decoration: none;" href="login.html">Login</a></button>
+                    <button><a style="color: white; text-decoration: none;"
+                            href="Sigin-up-form.html">Register</a></button>
+                </li>
+
+            </ul>
+        </nav>
+
+
+
+    </header>
+
+
+    <!-- Aside Ul Adbantages -->
+
+    <aside id="asideAdvantagesul">
+        <ul id="moreAdvantagesul">
+            <li>
+                <h3>Slect Your Course</h3>
+            </li>
+            <li>
+                <div>
+                    <img loading="lazy" src="./Img Container/webdev.jpg" alt="web">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#webdev"
+                        target="_blank">Web Development</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <i class="fa-brands fa-react"></i>
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#react"
+                        target="_blank">React JS Development</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <img src="./Img Container/ai.jpg" alt="ai">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#aii"
+                        target="_blank">Artificial Intelligence</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <img loading="lazy" src="./Img Container/Gamedev.webp" alt="game">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#gamedev"
+                        target="_blank">Game Development</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <img loading="lazy" src="./Img Container/graphicsdesiin.jfif" alt="graphics">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#graphic"
+                        target="_blank">Graphic Designing</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <img loading="lazy" src="./Img Container/marketing.webp" alt="digital">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#marketing"
+                        target="_blank">Digital Marketing</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <i class="fa-brands fa-python"></i>
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#phython"
+                        target="_blank">Python Programming</a>
+                </div>
+            </li>
+            <li>
+                <div>
+                    <img loading="lazy" src="./Img Container/vedioEdding.jfif" alt="vedio">
+                </div>
+                <div>
+                    <a onclick="removeAside()"
+                        href="http://127.0.0.1:3000/Front-End/Iframe%20Container/advantage.html#editing"
+                        target="_blank">Video Editing</a>
+                </div>
+            </li>
+        </ul>
+        </li>
+
+        </ul>
+    </aside>
+
+
+    <!---------------------Home section ------------------- -->
+    <home id="homeSction" class="fade-section">
+
+        <article>
+            <img src="./Img Container/Untitled.png" loading="lazy" alt="muImg">
+        </article>
+
+        <article>
+            <h3>Welcome To IT Learning Hub</h3>
+
+            <h1>Learn In-Demand IT Skills & Build Your Future Career</h1>
+
+            <p>
+                Master Web Development, Freelancing, AI Tools, Graphic Design, Digital Marketing,
+                and other in-demand technology skills through easy-to-follow lessons and practical projects.
+                Learn from industry-focused content, build real-world experience, and create a strong portfolio.
+                Whether you are a beginner or looking to upgrade your skills, our courses will help you gain
+                confidence, improve your expertise, and prepare for exciting career opportunities in the digital world.
+                Start your learning journey today and take the first step toward a successful future.
+            </p>
+        </article>
+
+
+    </home>
+
+
+    <!-- ------------Page 1----------------  -->
+
+
+
+    <header class="fade-section" id="blogSection">
+        <h1>Latest Blog Posts</h1>
+        <p>
+            Discover helpful articles, tutorials, industry insights, and expert tips
+            to enhance your skills and stay ahead in the world of technology.
+        </p>
+    </header>
+    <article id="pag2">
+
+        <div class="fade-section">
+            <a onclick="courseActiveBorder1()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist7">
+
+                <img src="./Img Container/ai.jpg" alt="ai">
+                <h4 style="width: fit-content;text-align: center; color: white;">Ai reboot</h4>
+            </a>
+        </div>
+
+        <div class="fade-section">
+
+            <a onclick="courseActiveBorder2()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist2">
+                <img src="./Img Container/pinkreact.jfif" loading="lazy" alt="App Development">
+                <h4 style="background-color: rgb(255, 145, 0); width: fit-content;text-align: center; color: white">
+                    React js
+                </h4>
+            </a>
+        </div>
+
+        <div class="fade-section">
+            <a onclick="courseActiveBorder3()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist1">
+                <img src="./Img Container/webdev.jpg" loading="lazy" loading="lazy" alt="Web dev">
+                <h4 style="background-color: rgb(59, 59, 184); width: fit-content; text-align: center; color: white">Web
+                    Development
+                </h4>
+            </a>
+        </div>
+        <div class="fade-section">
+            <a onclick="courseActiveBorder4()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist8">
+                <img src="./Img Container/marketing.webp" loading="lazy" alt="Marketing">
+                <h4 style="background-color: rgb(78, 139, 16); width: fit-content; text-align: center; color: white">
+                    Digital
+                    marketing</h4>
+            </a>
+        </div>
+        <div class="fade-section">
+
+            <a onclick="courseActiveBorder5()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist3">
+                <img src="./Img Container/cyber-security.jfif" loading="lazy" alt="cyber-security">
+                <h4 style="background-color: rgb(5, 5, 5); width: fit-content; text-align: center; color: white">
+                    Cyber-security</h4>
+            </a>
+        </div>
+
+        <div class="fade-section">
+
+            <a onclick="courseActiveBorder6()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist4">
+                <img src="./Img Container/vedioEdding.jfif" loading="lazy" alt="vedioEdding">
+                <h4
+                    style="background-color: rgb(255, 255, 255); color: black; width: fit-content; text-align: center; ">
+                    Vedio-Edding</h4>
+            </a>
+        </div>
+
+
+
+        <div class="fade-section">
+            <a onclick="courseActiveBorder7()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist6">
+
+                <img src="./Img Container/graphicsdesiin.jfif" loading="lazy" alt="graphicsdesiin">
+                <h4
+                    style="background-color: rgb(255, 8, 8); color: rgb(255, 255, 255); width: fit-content; text-align: center;">
+                    Graphics Desiin</h4>
+
+            </a>
+        </div>
+
+        <div class="fade-section">
+            <a onclick="courseActiveBorder8()"
+                style="text-decoration: none;  margin: 0 auto; display: flex; flex-direction: column; justify-content: center; align-items: center;"
+                href="#playlist5">
+
+                <img src="./Img Container/Gamedev.webp" loading="lazy" alt="Gamedev">
+                <h4 style="background-color: rgb(255, 8, 255); color: rgb(255, 255, 255);">Game Delvelopment</h4>
+
+            </a>
+        </div>
+
+    </article>
+
+    <!-- ---------------Course Section-------------------------- -->
+
+
+    <course id="courseSection">
+
+        <article>
+            <h1 class="fade-section">Learn IT Skills for the Future</h1>
+            <p class="fade-section">Explore industry-focused courses, build real-world projects, and gain the skills
+                needed for a successful
+                tech career</p>
+        </article>
+        <article>
+
+
+            <div class="courseContainer fade-section " id="playlist1">
+                <a href="https://youtu.be/tVzUXW6siu0?si=mKz6KZZ0isIlTTVR" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span> <img src="./Img Container/Web dev.jpg" alt="webcourse">
+                </a>
+                <h2>
+                    Sigma Web Development Course - Web Development Tutorials in...</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@CodeWithHarry" target="_blank"
+                            title="CodeWithHarry">CodeWithHarry</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>139 videos Last updated on Nov 9, 2024</h4>
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+                <p>
+                <p>Welcome to the Sigma Web Development Course - Web Development Tutorials in Hindi playlist! 🗿</p>
+
+                <p>📚 About this Playlist:
+                    Are you interested in learning web development but find most tutorials in English hard to
+                    follow? Look no further! This course is entirely in Hindi and is designed to take you from
+                    beginner to pro, one step at a time.</p>
+
+                <p>👨‍💻 Who is this for?</p>
+
+                <p>Beginners who want to dive into web development
+                    Intermediate developers looking to sharpen their skills
+                    Anyone who prefers learning in Hindi
+                    🛠️ What Will You Learn?</p>
+
+                <p> HTML, CSS, and JavaScript Basics
+                    Front-end and Back-end Development
+                    Database Integration
+                    Real-world Projects
+                    And much more!
+                    🔥 Quality Assurance:
+                    Rest assured, we've poured our hearts into creating high-quality tutorials for you. The best
+                    part? It's absolutely FREE and without any sponsors!</p>
+
+                <p>📅 Schedule:
+                    New videos will be added almost daily, so make sure to subscribe and hit the notification bell
+                    🔔 to stay updated!</p>
+                </p>
+
+
+
+            </div>
+
+
+
+
+            <div class="courseContainer fade-section  itimreact" id="playlist2">
+                <a href="https://youtu.be/DIAdcsa6gAQ?si=aeqDSCP3zzegqFoJ" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img src="./Img Container/React js.jpg" alt="react js">
+                </a>
+                <h2>
+                    React JS Full Free Course (New Updated) by WsCube Tech</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@wscubetech" target="_blank" title="WsCube Tech">WsCube
+                            Tech</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •31 videos •307,262 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay2()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLjVLYmrlmjGfsnKBvTJXO5MRsedAsifpp"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+            <div class="courseContainer fade-section  itimcyber" id="playlist3">
+                <a href="https://youtu.be/cKEf8H9cQGM?si=fDLgzHxzBkB6QEYa" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="97%" height="180px" src="./Img Container/cyber-security.jfif" alt="cyber">
+                </a>
+                <h2>
+                    Complete Cyber Security Course for Beginners with Practical Skills in 2026</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@WsCubeCyberSecurity" target="_blank"
+                            title="WsCube Cyber Security">WsCube Cyber Security</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •71 videos •2,354,539 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay3()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLjVLYmrlmjGfsnKBvTJXO5MRsedAsifpp"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+
+            <div class="courseContainer fade-section  itimedditing" id="playlist4">
+                <a href="https://youtu.be/_8WA5xlV3fo?si=tHc-PkItFTH-SacF" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" src="./Img Container/vedioEdding.jfif" alt="vedioedditing">
+                </a>
+                <h2>
+                    Video Editing Course - with Practical skill Training</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@tausifkhalid" target="_blank" title="Tausif Khalid">Tausif
+                            Khalid</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •10 videos •99,757 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay4()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://youtube.com/playlist?list=PLstDlXFjnsVpfEqTDLdVymyAZTEkxFuJd&si=6XT7NuQHRBhzvjor"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+
+
+            <div class="courseContainer fade-section  itimgame" id="playlist5">
+                <a href="https://youtu.be/4_92hSf0dJY?si=9lVSMOjbseI9sLE" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" height="190px" style="margin-top: 10px;" src="./Img Container/Gamedev.webp"
+                        alt="gameDevelopment">
+                </a>
+                <h2>
+                    Game Development Course - with Practical skill Training</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@FarhanAqeel" target="_blank" title="Farhan Aqeel">Farhan
+                            Aqeel</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •90 videos •800,899 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay5()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLBh8phtAyHPUY9fqgs1w6aHJALJ3_fMSc"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+
+
+            <div class="courseContainer fade-section  itimdesigin" id="playlist6">
+                <a href="https://youtu.be/DMrqIyziD2A?si=mjDfF-ZA3puA_9cx" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" height="190px" style="margin-top: 10px;" src="./Img Container/graphicsdesiin.jfif"
+                        alt="graphics">
+                </a>
+                <h2>Graphics Design - with Practical skill Training</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@SparkDigitally" target="_blank" title="Spark Digitally">Spark
+                            Digitally</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •202 videos •304,430 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay6()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://youtube.com/playlist?list=PLcjnzJ7zKsI5vXf8dUR-2up-8b6mWOGQn&si=5D-HWwYatmRdrzpy"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+            <div class="courseContainer fade-section  itimai" id="playlist7">
+                <a href="https://youtu.be/uB3i-qV6VdM?si=S0JfIJCBN0i1D22l" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" height="190px" style="margin-top: 10px;" src="./Img Container/ai.jpg" alt="ai">
+                </a>
+                <h2>Artificial Intelligence (Complete Playlist)</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@GateSmashers" target="_blank" title="Gate Smashers">Gate
+                            Smashers</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •202 videos •304,430 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay7()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+
+
+            <div class="courseContainer fade-section  itimdm" id="playlist8">
+                <a href="https://youtu.be/v2TA6vc8yeM?si=-F99HESJI9XbleLc" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" height="190px" style="margin-top: 10px;" src="./Img Container/digital.jpg"
+                        alt="ai">
+                </a>
+                <h2>Digital Marketing Complete Course - ...</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@flp00" target="_blank" title="
+Free Learning Point">
+                            Free Learning Point</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •213 videos •12,304,430 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay8()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PL9ERAJ-z6sHX21rKpdC48RHm1U2ZOZ2tb"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+            <div class="courseContainer fade-section  itimphy" id="playlist9">
+                <a href="https://youtu.be/7wnove7K-ZQ?si=0QdZ6-MHOG9dwXNM" target="_blank"> <span id="imgPlay">▶ Play
+                        Now</span>
+                    <img width="94%" height="190px" style="margin-top: 10px;" src="./Img Container/phthon.webp"
+                        alt="ai">
+                </a>
+                <h2>Python for Beginners (Full Course) | #100DaysOfCode..</h2>
+                <span id="herySect">
+                    <h3><a href="https://www.youtube.com/@CodeWithHarry" target="_blank" title="Code With Harry">
+                            Code With Harry</a></h3>
+                    <h3><span><sup>.</sup></span> <span>Course</span></h3>
+                </span>
+                <h4>Playlist •100 videos •622,304,430 views</h4>
+
+                <span onclick="changeMark(this)" id="bookmark" class="bookmark"><i
+                        class="fa-regular fa-bookmark"></i></span>
+                <span id="share" onclick="shareoverlay9()"><i class="fa-solid fa-share"></i></span>
+                <btnSect id="btnSect">
+
+
+                    <button><a target="_blank"
+                            href="https://www.youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg"><i
+                                class="fa-solid fa-play"></i>&nbsp; View
+                            playlist</a></button>
+                    <button onclick="showCommentOverlay()"><i class="fa-solid fa-comment"></i> Comment</button>
+
+                </btnSect>
+
+            </div>
+
+
+
+        </article>
+    </course>
+    <!-- ---------------Overlay Card section --------------------- -->
+    <overlay-Card id="overlayCard">
+
+        <article id="shareOverlay">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay()" id="closeshareOverlay">❌</span>
+                <input id="inputC1" type="text"
+                    value="https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w" readonly> <button
+                    onclick="copyNow1()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay2">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay2()" id="closeshareOverlay">❌</span>
+                <input id="inputC2" type="text"
+                    value="https://youtube.com/playlist?list=PLjVLYmrlmjGfsnKBvTJXO5MRsedAsifpp&si=Ikn6kWSKuv8CX9fk"
+                    readonly> <button onclick="copyNow2()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay3">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay3()" id="closeshareOverlay">❌</span>
+                <input id="inputC3" type="text"
+                    value="https://www.youtube.com/playlist?list=PLwO5-rumi8A4J7h4Fm92TEC00gfZUk7ls" readonly> <button
+                    onclick="copyNow3()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay4">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay4()" id="closeshareOverlay">❌</span>
+                <input id="inputC4" type="text"
+                    value="https://youtube.com/playlist?list=PLstDlXFjnsVpfEqTDLdVymyAZTEkxFuJd&si=6XT7NuQHRBhzvjor"
+                    readonly> <button onclick="copyNow4()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay5">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay5()" id="closeshareOverlay">❌</span>
+                <input id="inputC5" type="text"
+                    value="https://youtube.com/playlist?list=PLBh8phtAyHPUY9fqgs1w6aHJALJ3_fMSc&si=1-wzlm4bo6ws8TVY"
+                    readonly> <button onclick="copyNow5()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+        <article id="shareOverlay6">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay6()" id="closeshareOverlay">❌</span>
+                <input id="inputC6" type="text"
+                    value="https://youtube.com/playlist?list=PLcjnzJ7zKsI5vXf8dUR-2up-8b6mWOGQn&si=5D-HWwYatmRdrzpy"
+                    readonly> <button onclick="copyNow6()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay7">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay7()" id="closeshareOverlay">❌</span>
+                <input id="inputC7" type="text"
+                    value="https://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI" readonly> <button
+                    onclick="copyNow7()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+        <article id="shareOverlay8">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay8()" id="closeshareOverlay">❌</span>
+                <input id="inputC8" type="text"
+                    value="https://www.youtube.com/playlist?list=PL9ERAJ-z6sHX21rKpdC48RHm1U2ZOZ2tb" readonly> <button
+                    onclick="copyNow8()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+
+        <article id="shareOverlay9">
+
+            <div class="fade-section">
+                <h2>Share</h2>
+                <span onclick="closeshareOverlay9()" id="closeshareOverlay">❌</span>
+                <input id="inputC9" type="text"
+                    value="https://www.youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg" readonly> <button
+                    onclick="copyNow9()" style="padding: 4px 4px; margin-left: 5px;">Copy</button>
+            </div>
+
+        </article>
+
+        <article id="commentOverlay">
+
+            <div class="fade-section">
+                <h2>Comment</h2>
+                <span onclick="closecommentOverlay()" id="closeCommentOverlay">❌</span>
+                <input type="text" id="comment" placeholder="Add your comment">
+                <br>
+                <div>
+                    <button onclick="checkcomment()">Submit</button>
+
+                </div>
+            </div>
+
+        </article>
+
+    </overlay-Card>
+
+
+
+    <!-- -----------Contact Now-------------- -->
+
+    <contact-section id="contactSection">
+        <h1 class="fade-section">Contact us</h1>
+        <main>
+            <article class="contact-box">
+
+                <article class="fade-section">
+                    <h4>📩 Get In Touch</h4>
+
+                    <h1>Start Your Journey in IT with Us</h1>
+
+                    <p>
+                        Welcome to our IT Academy where we help students build strong skills in
+                        <b>Web Development, Programming, UI/UX Design, and Video Editing</b>.
+                    </p>
+
+                    <p>
+                        Our goal is to provide practical learning with real-world projects so that every student
+                        can gain confidence and become job-ready in the tech industry.
+                    </p>
+
+                    <p>
+                        Whether you are a beginner or want to upgrade your skills, we guide you step-by-step
+                        from basics to advanced level.
+                    </p>
+
+                </article>
+                <article>
+                    <div class="contact-links  fade-section">
+
+                        <a href="tel:+923094194640">
+                            <i class="fa-solid fa-phone"></i> &nbsp; +92 309 4194640
+                        </a>
+                        <br>
+
+                        <a href="https://wa.me/923094194640" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> &nbsp; Chat on WhatsApp
+                        </a>
+
+                        <br>
+                        <a href="mailto:abdullahkhon391@gmail.com">
+                            <i class="fa-solid fa-envelope-open"></i> &nbsp; abdullahkhon391@gmail.com
+                        </a>
+
+                    </div>
+
+                    <p class="note fade-section">
+                        ⚡ Usually reply within a few hours | Available for freelance work worldwide
+                    </p>
+
+                </article>
+            </article>
+
+
+        </main>
+
+    </contact-section>
+
+
+    <!-- -----------------About Section------------- -->
+
+    <h1 id="aboutSect" class="fade-section">About us</h1>
+
+
+    <about-section id="aboutSecion">
+
+        <main class="fade-section">
+            <h1>What We Teach</h1>
+            <p>
+
+                ✔ HTML <br>
+                ✔ CSS <br>
+                ✔ Vedio editting <br>
+                ✔ Bootsrap <br>
+                ✔ Digital Marketing <br>
+                ✔ JavaScript <br>
+                ✔ React JS <br>
+                ✔ Tailwind CSS <br>
+                ✔ Python <br>
+                ✔ Artificial Intelligence (AI) <br>
+                ✔ Graphic Design <br>
+                ✔ Game Development
+
+            </p>
+
+
+
+        </main>
+
+        <section>
+            <article>
+                <h1 class="fade-section">About Founder</h1>
+                <p class="fade-section">My name is Abdullah Khan, and I am passionate about technology, web development,
+                    and artificial
+                    intelligence. I created this platform to share knowledge and help students learn valuable IT skills.
+                </p>
+                <h2 class="fade-section">Our Mission</h2>
+                <p class="fade-section">Our mission is to make IT education accessible to everyone and help learners
+                    build valuable skills
+                    for their future careers.</p>
+
+                <div>
+
+                    <aside class="fade-section">
+                        <h4>Why Choose Us?</h4>
+                        <p>
+                            1. Beginner-Friendly Lessons <br>
+                            2. Practical Projects <br>
+                            3. Easy-to-Follow Tutorials <br>
+                        </p>
+                    </aside>
+
+
+                    <aside class="fade-section">
+                        <p>
+                            4. Latest Technologies <br>
+                            5. Free Learning Resources <br>
+                            6. Career-Oriented Content <br>
+                        </p>
+                    </aside>
+
+                    <aside class="fade-section">
+                        <h4>Future Goals</h4>
+                        <p>
+                            1. Advanced AI Courses <br>
+                            2. Live Classes <br>
+                            3. Certificates
+                        </p>
+                    </aside>
+
+                    <aside class="fade-section">
+                        <p>
+                            5. Career Guidance <br>
+                            6. More Hands-On Projects
+                        </p>
+                    </aside>
+
+                </div>
+
+            </article>
+
+        </section>
+    </about-section>
+
+    <!-- -----------Footer Section----------------- -->
+
+
+
+    <footer id="footerSect">
+        <p>&copy; 2026 All Rights Reserved.
+            <strong>Designed</strong> & Developed by <b>Abdullah khan</b>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

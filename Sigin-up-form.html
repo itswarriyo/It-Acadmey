@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Now</title>
+    <link rel="icon" href="./Img Container/it8.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="L.S.O.css">
+</head>
+
+<body style="background-color: rgb(37, 37, 37);">
+    <button class="goBack"> <a href="index.html">GO Back</a></button>
+
+    <main id="mainReg">
+        <h1 class="fade-section">Register Now</h1>
+        <p class="fade-section">Create your new account and start your journey with us 🚀</p>
+        <h2 id="serror"></h2>
+        <form id="regform" class="fade-section">
+            <label for="sName">Enter Name</label>
+            <input type="text" name="name" id="sName" placeholder="Enter your name,,,,,">
+
+
+            <label for="smail">Enter email</label>
+            <input type="email" name="email" id="smail" placeholder="Enter your email,,,,,">
+
+
+            <label for="sPass1">Craete password</label>
+            <input type="password" name="pass1" id="sPass1" placeholder="Create password,,,,,">
+
+
+            <label for="sPass2">Confirm password</label>
+            <input type="password" name="pass2" id="sPass2" placeholder="Confirm password,,,,,">
+            <button onclick="shBtn()" id="sHBtn">Show password <i class='fa-solid fa-eye'></i> </button>
+
+            <label for="sCountry">Select Country</label>
+
+            <select id="sCountry" name="country">
+
+                <option value="">Select Country </option>
+                <option value="PK">Pakistan</option>
+                <option value="IN">India</option>
+                <option value="US">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="CA">Canada</option>
+                <option value="AU">Australia</option>
+                <option value="DE">Germany</option>
+                <option value="FR">France</option>
+                <option value="IT">Italy</option>
+                <option value="ES">Spain</option>
+                <option value="BR">Brazil</option>
+                <option value="MX">Mexico</option>
+                <option value="JP">Japan</option>
+                <option value="CN">China</option>
+                <option value="KR">South Korea</option>
+                <option value="SA">Saudi Arabia</option>
+                <option value="AE">United Arab Emirates</option>
+                <option value="TR">Turkey</option>
+                <option value="ZA">South Africa</option>
+                <option value="NG">Nigeria</option>
+
+            </select>
+
+            <label for="sOtp">Enter otp</label>
+            <div id="otpdev">
+                <input class="sotp" name="otp1" id="sOtp" type="text" maxlength="1">
+                <input class="sotp" name="otp2" type="text" maxlength="1">
+                <input class="sotp" name="otp3" type="text" maxlength="1">
+                <input class="sotp" name="otp4" type="text" maxlength="1">
+            </div>
+
+
+
+            <button id="sBtn" > Create Account</button>
+
+        </form>
+    </main>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="L.S.O.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1994 @@
+:root {
+
+    /* Backgrounds */
+    --bg-color-1: #fcfcfc;
+    --bg-color-2: #fcf8f8;
+    --bg-color-3: #212122;
+    --bg-color-4: #fc0000;
+    --bg-color-5: #0096b1;
+    --bg-color-6: #21153d;
+
+    /* Text */
+    --text-color-1: #1f2937;
+    --text-light-2: #ff0000;
+    --text-light-3: #0385d1;
+    --text-light-4: #ffffff;
+    --text-light-5: #000000;
+
+    /* Borders */
+    --border-color-1: #e5e7eb;
+    --border-color-2: #004be0;
+    --border-color-3: #14027a;
+    --border-color-4: #0993d3;
+    --border-color-5: #adadad;
+    --border-color-6: #000000;
+
+
+    /* Shadows */
+    --box-shadow-1: 0 0px 15px rgba(0, 0, 0);
+    --box-shadow-2: 0 0px 15px 2px rgb(255, 255, 255);
+    --box-shadow-3: 0 0px 15px rgb(4, 99, 189);
+    --box-shadow-hover-1: 0 0px 15px 2px rgba(0, 0, 0);
+    --box-shadow-hover-2: 0 0px 15px 2px rgb(173, 170, 170);
+    --box-shadow-hover-3: 0 0px 15px 2px rgb(4, 99, 189);
+
+
+    /* Radius */
+    --border-radius-1: 12px;
+    --border-radius-2: 15px;
+    --border-radius-3: 20px;
+    --border-radius-4: 90px;
+    --border-radius-5: 180px;
+
+
+    /* Transition */
+    --transition-1: all 0.3s linear;
+    --transition-2: all 0.5s linear;
+    --transition-3: all 1s linear;
+
+}
+
+/* -------------------Scroll Bar------------------- */
+
+body::-webkit-scrollbar {
+    width: 8px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: red;
+}
+
+body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+
+/* Global style */
+body {
+    margin: 0px;
+    padding: 0px;
+    overflow: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    background-color: rgb(202, 202, 202);
+}
+
+#toppper {
+    position: fixed;
+    z-index: 999;
+    background-color: red;
+    padding: 5px 10px;
+    border-radius: 10px;
+    bottom: 30px;
+    right: 15px;
+    transition: var(--transition-1);
+    text-decoration: none;
+    color: white;
+}
+
+#toppper:hover {
+    background-color: rgb(104, 17, 17);
+    cursor: pointer;
+}
+
+
+#favourite {
+    position: fixed;
+    z-index: 999;
+    background-color: rgb(255, 255, 255);
+    padding: 5px 8px;
+    border-radius: 90px;
+    bottom: 70px;
+    right: 13px;
+    transition: var(--transition-1);
+    text-decoration: none;
+    color: rgb(207, 0, 0);
+}
+
+
+#favourite:hover {
+    background-color: rgb(104, 17, 17);
+    cursor: pointer;
+    color: white;
+}
+
+
+/* Meune Bar */
+
+#menueBar {
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: var(--transition-1);
+}
+
+#menueBar:hover {
+    background-color: rgb(194, 192, 192);
+}
+
+
+/* --------------show message-------------- */
+
+#messContainer #showMess {
+    position: fixed;
+    z-index: 99999;
+    background-color: white;
+    box-shadow: var(--box-shadow-1);
+    padding: 25px 14px;
+    border-radius: var(--border-radius-1);
+    right: -550px;
+    transition: var(--transition-1);
+    top: 70px;
+}
+
+#messContainer #showMess.show-mess {
+    animation-name: messAnimi;
+    animation-duration: 5s;
+    animation-timing-function: 1;
+}
+
+@keyframes messAnimi {
+
+    0% {
+        right: -550px;
+    }
+
+    20% {
+        right: 20px;
+    }
+
+
+    40% {
+        right: 20px;
+    }
+
+    60% {
+        right: 20px;
+    }
+
+    80% {
+        right: 20px;
+    }
+
+    100% {
+        right: -550px;
+    }
+}
+
+/*-------------- Header Section------------ */
+
+#headerSection nav {
+    display: flex;
+    align-items: center;
+    gap: 250px;
+    background-color: rgb(245, 0, 0);
+    height: 80px;
+    width: 100%;
+    box-shadow: var(--box-shadow-1);
+    position: fixed;
+    top: 0px;
+    z-index: 999;
+}
+
+
+#headerSection nav ul:nth-of-type(1),
+#headerSection nav ul:nth-of-type(2),
+#headerSection nav ul:nth-of-type(3) {
+    list-style: none;
+}
+
+
+#headerSection nav ul:nth-of-type(1) li {
+    /* padding: 10px; */
+    background-color: var(--bg-color-1);
+    border-radius: var(--border-radius-5);
+}
+
+
+#headerSection nav ul:nth-of-type(1) li img {
+    width: 140px;
+    height: auto;
+}
+
+#headerSection nav ul:nth-of-type(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-left: -50px;
+}
+
+#headerSection nav ul:nth-of-type(2) li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: var(--border-radius-3);
+    transition: var(--transition-1);
+}
+
+
+#headerSection nav ul:nth-of-type(2) li a:hover {
+    background-color: var(--bg-color-2);
+    color: var(--text-light-2);
+
+}
+
+#headerSection nav ul:nth-of-type(3) {
+    margin-left: -190px;
+}
+
+
+#headerSection nav ul:nth-of-type(3) li button:nth-of-type(1) {
+    background-color: var(--bg-color-1);
+    padding: 5px 20px;
+    border-radius: var(--border-radius-5);
+    border: none;
+    font-weight: bold;
+    transition: var(--transition-1);
+    margin-right: 6px;
+}
+
+#headerSection nav ul:nth-of-type(3) li button:nth-of-type(1):hover {
+    background-color: rgb(223, 223, 223);
+    cursor: pointer;
+}
+
+
+#headerSection nav ul:nth-of-type(3) li button:nth-of-type(2) {
+    padding: 10px 28px;
+    border-radius: var(--border-radius-5);
+    border: none;
+    color: var(--text-light-4);
+    font-weight: bold;
+    transition: var(--transition-1);
+    cursor: pointer;
+    background: linear-gradient(5deg, rgb(102, 102, 102), rgb(8, 8, 8), rgb(255, 255, 255));
+    background-size: 300% 300%;
+    animation: registerAi 6s linear infinite;
+}
+
+@keyframes registerAi {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 50% 0%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+
+    }
+
+
+    75% {
+        background-position: 50% 100%;
+    }
+
+    100% {
+        background-position: 50% 0%;
+
+    }
+}
+
+
+
+#headerSection nav ul:nth-of-type(3) li button:nth-of-type(2):hover {
+    animation: none;
+    background: linear-gradient(5deg, rgb(53, 52, 52), rgb(48, 47, 47), rgb(34, 33, 33));
+}
+
+
+/*------------------ More Advantages ul-------------- */
+
+#asideAdvantagesul {
+    position: relative;
+}
+
+#asideAdvantagesul #moreAdvantagesul {
+    background-color: black;
+    min-width: 300px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    z-index: 9999;
+    position: fixed;
+    right: -750px;
+    top: 70px;
+    transition: var(--transition-2);
+}
+
+#asideAdvantagesul #moreAdvantagesul.Show-Advantage-ul {
+    right: 350px;
+}
+
+
+#asideAdvantagesul #moreAdvantagesul li {
+    list-style: none;
+}
+
+
+#asideAdvantagesul #moreAdvantagesul li {
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+}
+
+#asideAdvantagesul #moreAdvantagesul li:nth-of-type(1) h3 {
+    color: white;
+    background-color: var(--bg-color-4);
+    border-radius: 20px 5px;
+    padding: 8px 15px;
+    margin-left: 24px;
+}
+
+#asideAdvantagesul #moreAdvantagesul li {
+    margin-bottom: 15px;
+
+}
+
+#asideAdvantagesul #moreAdvantagesul li div:nth-of-type(2) {
+    max-width: 210px;
+    min-width: 210px;
+    background-color: var(--bg-color-3);
+    padding: 8px 20px;
+    border-radius: 10px;
+    transition: var(--transition-1);
+    cursor: pointer;
+
+}
+
+#asideAdvantagesul #moreAdvantagesul li div:nth-of-type(1) img {
+    width: 40px;
+    height: 40px;
+    border-radius: 180px;
+    box-shadow: 0px 0px 5px white;
+
+}
+
+
+#asideAdvantagesul #moreAdvantagesul li div:nth-of-type(1) i {
+    color: var(--border-color-4);
+    font-size: 40px;
+    box-shadow: 0px 0px 5px white;
+    border-radius: 90px;
+}
+
+#asideAdvantagesul #moreAdvantagesul li:nth-of-type(4) div:nth-of-type(1) i {
+    color: orange;
+    font-size: 40px;
+    box-shadow: 0px 0px 5px white;
+    border-radius: 90px;
+}
+
+#asideAdvantagesul #moreAdvantagesul li:nth-of-type() div:nth-of-type(1) i {
+    color: orange;
+    font-size: 40px;
+    box-shadow: 0px 0px 5px white;
+    border-radius: 90px;
+}
+
+#asideAdvantagesul #moreAdvantagesul li div:nth-of-type(2):hover {
+    background-color: rgb(0, 0, 0);
+}
+
+#asideAdvantagesul #moreAdvantagesul li div:nth-of-type(2) a {
+    color: var(--text-light-4);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+
+/* ------------Home section--------------- */
+
+#homeSction {
+    scroll-margin-top: 90px;
+    margin-top: 50px;
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#homeSction article:nth-of-type(1) img {
+    margin-top: 60px;
+    width: 64%;
+    border-radius: 180px;
+    margin-left: 40px;
+    filter: drop-shadow(0px 0px 7px rgb(0, 0, 0));
+    transition: var(--transition-1);
+}
+
+#homeSction article:nth-of-type(1) img:hover {
+    filter: drop-shadow(0px 0px 13px rgb(0, 0, 0));
+    transform: scale(1.01);
+}
+
+#homeSction article:nth-of-type(2) {
+    margin-left: -130px;
+    margin-right: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 60px;
+    box-shadow: 0px 0px 6px 3px white;
+    border-top: 3px solid rgb(184, 182, 182);
+    border-bottom: 3px solid rgb(187, 184, 184);
+    transition: var(--transition-1);
+
+}
+
+#homeSction article:nth-of-type(2):hover {
+    border-top: 3px solid rgb(255, 255, 255);
+    border-bottom: 3px solid rgb(255, 255, 255);
+    box-shadow: var(--box-shadow-2);
+}
+
+#homeSction article:nth-of-type(2) h1 {
+    color: rgb(255, 0, 0);
+    font-weight: bol d;
+}
+
+#homeSction article:nth-of-type(2) p {
+    color: rgb(129, 129, 129);
+    text-align: justify;
+}
+
+
+/*----------------- page 2------------------- */
+
+#blogSection {
+    scroll-margin-top: 99px;
+}
+
+#blogSection>* {
+    margin: 50px auto;
+    text-align: center;
+}
+
+#blogSection h1 {
+    margin-bottom: -30px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 4px rgb(255, 255, 255);
+    width: fit-content;
+    padding: 5px 10px;
+    color: red;
+    border-radius: 10px 20px;
+}
+
+
+
+#blogSection p {
+    color: rgb(68, 67, 67);
+}
+
+
+body>#pag2 {
+    position: relative;
+    margin-top: 270px;
+    margin-left: 540px;
+}
+
+body>#pag2>div {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: -190px;
+    left: -140px;
+}
+
+
+body>#pag2>div img {
+    border-radius: 90%;
+    width: 75%;
+    height: 150px;
+    filter: drop-shadow(0px 0px 5px blue);
+    transition: var(--transition-1);
+}
+
+
+body>#pag2>div img:hover {
+    filter: drop-shadow(0px 0px 10px rgb(33, 33, 218));
+    transform: scale(1.06);
+}
+
+
+body>#pag2>div h4,
+body>#pag2>div h6 {
+    color: white;
+    background-color: rgb(0, 110, 255);
+    padding: 4px 10px;
+    border-radius: 10px 20px;
+    color: #004be0;
+}
+
+
+
+body>#pag2>div:nth-of-type(2) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: -210px;
+    left: 150px;
+}
+
+
+body>#pag2>div:nth-of-type(2) img {
+    border-radius: 180% 180% 360%;
+    width: 91%;
+    height: 170px;
+    filter: drop-shadow(0px 0px 5px red);
+    transition: var(--transition-1);
+}
+
+body>#pag2>div:nth-of-type(2) img:hover {
+    filter: drop-shadow(0px 0px 9px red);
+
+}
+
+body>#pag2>div:nth-of-type(3) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: -220px;
+    left: 380px;
+}
+
+body>#pag2>div:nth-of-type(3) img {
+    width: 67%;
+    height: 200px;
+    filter: drop-shadow(0px 0px 6px rgb(162, 0, 255));
+    transition: var(--transition-1);
+
+}
+
+body>#pag2>div:nth-of-type(3) img:hover {
+    filter: drop-shadow(0px 0px 9px rgb(212, 0, 255));
+
+}
+
+
+body>#pag2>div:nth-of-type(4) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 60px;
+    left: -430px;
+}
+
+body>#pag2>div:nth-of-type(4) img {
+    width: 80%;
+    height: 190px;
+    border-radius: 180% 90% 40%;
+    filter: drop-shadow(0px 0px 4px rgb(247, 242, 171));
+    transition: var(--transition-1);
+}
+
+
+body>#pag2>div:nth-of-type(4) img:hover {
+    filter: drop-shadow(0px 0px 7px rgb(241, 223, 163));
+
+}
+
+
+
+body>#pag2>div:nth-of-type(5) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 60px;
+    left: -180px;
+}
+
+body>#pag2>div:nth-of-type(5) img {
+    width: 50%;
+    height: 170px;
+    filter: drop-shadow(0px 0px 5px rgb(4, 227, 235));
+    transition: var(--transition-1);
+
+}
+
+body>#pag2>div:nth-of-type(5) img:hover {
+    filter: drop-shadow(0px 0px 9px rgb(4, 200, 235));
+
+}
+
+body>#pag2>div:nth-of-type(6) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: -199px;
+    left: -450px;
+}
+
+body>#pag2>div:nth-of-type(6) img {
+    border-radius: 90% 180% 90% 240%;
+    width: 90%;
+    height: 170px;
+    filter: drop-shadow(0px 0px 5px rgb(4, 235, 54));
+    transition: var(--transition-1);
+
+}
+
+
+body>#pag2>div:nth-of-type(6) img:hover {
+    filter: drop-shadow(0px 0px 9px rgb(4, 235, 54));
+
+}
+
+
+
+body>#pag2>div:nth-of-type(7) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 77px;
+    left: 120px;
+}
+
+body>#pag2>div:nth-of-type(7) img {
+    width: 80%;
+    height: 170px;
+    border-radius: 90% 180%;
+}
+
+
+body>#pag2>div:nth-of-type(8) {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 80px;
+    left: 460px;
+}
+
+body>#pag2>div:nth-of-type(8) img {
+    width: 80%;
+    height: 170px;
+    border-radius: 180% 90%;
+}
+
+
+/* ----------------Course Section------------------ */
+
+
+#courseSection {
+    scroll-margin-top: 99px;
+    /* margin-top: 850px; */
+}
+
+#courseSection article:nth-of-type(1) {
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 650px;
+}
+
+#courseSection article:nth-of-type(1) h1 {
+    background-color: white;
+    box-shadow: 0px 0px 15px 4px rgb(255, 255, 255);
+    width: fit-content;
+    color: red;
+    padding: 5px 10px;
+    border-radius: 10px 20px;
+    text-align: center;
+    margin: 22px auto;
+}
+
+#courseSection article:nth-of-type(1) p {
+    text-align: center;
+    color: #212122;
+}
+
+#courseSection article:nth-of-type(2) {
+    margin: 50px 50px 50px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.courseContainer {
+    position: relative;
+    padding: 20px 20px 20px 28px;
+    overflow: hidden;
+    border-radius: 15px;
+    overflow: auto;
+    overflow-x: hidden;
+    height: 500px;
+    scroll-margin-top: 99px;
+    transition: var(--transition-1);
+}
+
+.courseContainer:hover {
+    filter: brightness(0.9);
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+}
+
+.courseContainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+.courseContainer::-webkit-scrollbar-thumb {
+    background: rgb(143, 143, 143);
+
+}
+
+.courseContainer::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+
+
+.courseContainer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/Web dev.jpg") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+
+.courseContainer * {
+    color: white;
+}
+
+.courseContainer h2 {
+    background-color: #004be079;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.courseContainer a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.courseContainer a img {
+    border-radius: 20px;
+    position: relative;
+}
+
+.courseContainer a img:hover {
+    filter: brightness(0.7);
+}
+
+.courseContainer a #imgPlay {
+    position: absolute;
+    z-index: 9;
+    background-color: #000000a2;
+    padding: 5px 10px;
+    border-radius: 20px;
+    opacity: 0;
+}
+
+.courseContainer a:hover #imgPlay {
+    opacity: 1;
+}
+
+.courseContainer a:has(#imgPlay:hover) img {
+    filter: brightness(0.7);
+}
+
+.courseContainer>#herySect {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: -15px;
+}
+
+.courseContainer #herySect h3 a {
+    text-decoration: none;
+}
+
+.courseContainer #herySect h3:nth-of-type(2) {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.courseContainer #bookmark,
+.courseContainer #share {
+    background-color: rgba(0, 0, 0, 0.466);
+    border-radius: 90px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.courseContainer #share {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.courseContainer #herySect h3:nth-of-type(2) span {
+    color: rgb(231, 229, 229);
+    font-size: 15px;
+}
+
+.courseContainer h4 {
+    color: rgb(223, 223, 223);
+    background-color: #0000008e;
+    padding: 4px;
+    border-radius: 10px;
+    width: fit-content;
+
+}
+
+.courseContainer p {
+    color: rgb(245, 245, 245);
+    position: relative;
+}
+
+
+.courseContainer p::before {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    background: url("./Img Container/Web dev.jpg") center/cover no-repeat;
+    filter: blur(37px);
+    inset: 0;
+    padding: 20px;
+}
+
+
+.courseContainer #btnSect button:nth-of-type(1) {
+
+    padding: 5px 10px;
+    border-radius: 15px;
+    border: none;
+    background-color: white;
+
+}
+
+.courseContainer #btnSect button:nth-of-type(1):hover {
+    background-color: rgb(219, 217, 217);
+}
+
+
+.courseContainer #btnSect button:nth-of-type(1) a i {
+    color: black;
+}
+
+.courseContainer #btnSect button:nth-of-type(1) a {
+    /* background-color: white; */
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.courseContainer #btnSect button:nth-of-type(2) {
+    background-color: transparent;
+    border: 2px solid gray;
+    border-radius: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 3px;
+}
+
+.courseContainer #btnSect button:nth-of-type(2):hover {
+    filter: brightness(1.3);
+}
+
+
+/*------------------------- Overlay Card Section ------------------- */
+
+/* Share */
+
+#overlayCard #shareOverlay {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+/* Share ovelay 2 */
+
+
+#overlayCard #shareOverlay2 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay2.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay2 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay2 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay2 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay2 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay2 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+
+/* Share ovelay 3 */
+
+
+#overlayCard #shareOverlay3 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay3.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay3 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay3 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay3 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay3 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay3 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+
+/* Share ovelay 4 */
+
+
+#overlayCard #shareOverlay4 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay4.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay4 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay4 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay4 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay4 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay4 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+
+/* Share ovelay 5 */
+
+
+#overlayCard #shareOverlay5 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay5.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay5 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay5 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay5 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay5 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay5 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+/* Share ovelay 6 */
+
+
+#overlayCard #shareOverlay6 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay6.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay6 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay6 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay6 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay6 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay6 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+
+/* Share ovelay 4 */
+
+
+#overlayCard #shareOverlay7 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay7.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay7 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay7 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay7 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay7 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay7 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+/* show share----------------------8 */
+
+#overlayCard #shareOverlay8 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay8.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay8 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay8 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay8 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay8 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay8 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+
+/* share overlay -----------------9 */
+
+
+
+#overlayCard #shareOverlay9 {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #shareOverlay9.shareOverlay {
+    display: flex;
+}
+
+#overlayCard #shareOverlay9 div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #shareOverlay9 div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #shareOverlay9 #closeshareOverlay {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+}
+
+#overlayCard #shareOverlay9 #closeshareOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #shareOverlay9 h2 {
+    position: absolute;
+    top: -4px;
+    left: 20px;
+    color: white;
+    font-size: 19px;
+}
+
+/* -------Add comment------- */
+
+
+#overlayCard #commentOverlay {
+    position: fixed;
+    z-index: 999;
+    background-color: #0000006e;
+    top: 0px;
+    width: 100%;
+    height: 105vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#overlayCard #commentOverlay.showCommentOverlay {
+    display: flex;
+}
+
+#overlayCard #commentOverlay div {
+    background-color: var(--bg-color-3);
+    padding: 10px;
+    border-radius: 20px;
+    width: 30%;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#overlayCard #commentOverlay div input {
+    background-color: black;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    width: 70%;
+    border-radius: 10px;
+}
+
+#overlayCard #commentOverlay #closeCommentOverlay {
+    /* position: absolute; */
+    right: 20px;
+    top: 10px;
+    cursor: pointer;
+    margin-top: -130px;
+    /* margin-left: 120px; */
+}
+
+#overlayCard #commentOverlay #closeCommentOverlay:hover {
+    filter: brightness(2.2);
+}
+
+#overlayCard #commentOverlay h2 {
+    position: absolute;
+    top: -4px;
+    left: 40px;
+    color: white;
+    font-size: 19px;
+}
+
+
+
+/* Course 2 ----------------*/
+
+.itimreact::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/React\ js.jpg") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+.itimreact h4 {
+    background-color: rgba(0, 0, 0, 0.582);
+}
+
+
+.itimreact .react h2 {
+    background-color: rgb(79, 0, 226);
+}
+
+.itimcyber::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/cyber-security.jfif") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+.itimcyber h4 {
+    background-color: #00000062 !important;
+}
+
+
+.itimcyber h2 {
+    background-color: rgba(4, 8, 65, 0.507);
+}
+
+
+.itimedditing::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/vedioEdding.jfif") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+
+.itimedditing h2 {
+    background-color: rgb(0, 0, 0);
+}
+
+.itimgame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/Gamedev.webp") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+
+
+
+.itimgame h2 {
+    background-color: rgb(219, 3, 208);
+}
+
+.itimdesigin::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/graphicsdesiin.jfif") center/cover no-repeat;
+    filter: blur(49px);
+    z-index: -1;
+}
+
+.itimdesigin h2 {
+    background-color: rgb(255, 127, 80);
+}
+
+
+.itimai::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/ai.jpg") center/cover no-repeat;
+    filter: blur(19px);
+    z-index: -1;
+}
+
+.itimai h2 {
+    background-color: rgb(5, 84, 87);
+}
+
+
+
+
+.itimdm::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/digital.jpg") center/cover no-repeat;
+    filter: blur(39px);
+    z-index: -1;
+}
+
+.itimdm h2 {
+    background-color: rgb(243, 174, 85);
+}
+
+
+
+.itimphy::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./Img Container/phthon.webp") center/cover no-repeat;
+    filter: blur(39px);
+    z-index: -1;
+}
+
+.itimphy h2 {
+    background-color: rgb(132, 0, 255);
+}
+
+
+/* ---------------Show favourite container-------------------- */
+
+
+#favouriteContainer {
+    position: fixed;
+    width: 420px;
+    height: 100vh;
+    background-color: white;
+    z-index: 999;
+    box-shadow: 10px 0px 15px var(--bg-color-4);
+    right: -500px;
+    transition: var(--transition-1);
+    overflow: auto;
+    overflow-x: hidden;
+}
+
+#favouriteContainer.show-fcart {
+    right: 0px;
+}
+
+#favouriteContainer::-webkit-scrollbar {
+    width: 10px;
+}
+
+#favouriteContainer::-webkit-scrollbar-thumb {
+    background: rgb(250, 142, 142);
+    border-radius: 99px;
+}
+
+#favouriteContainer::-webkit-scrollbar-track {
+    background: white;
+}
+
+#favouriteContainer #favouriteMain {
+    position: relative;
+    padding: 25px;
+    padding-top: 80px;
+}
+
+#favouriteContainer #favouriteMain .courseContainer {
+    margin-bottom: 30px;
+}
+
+#favouriteContainer #favouriteMain .courseContainer:last-child {
+    margin-bottom: 50px;
+}
+
+#favouriteContainer #favouriteMain h1 {
+
+    margin-top: -20px;
+
+}
+
+#favouriteContainer #favouriteCloser i {
+    position: absolute;
+    top: 40px;
+    right: 10px;
+    z-index: 99999;
+    font-size: 24px;
+    cursor: pointer;
+    filter: brightness(1.4);
+    transition: var(--transition-1);
+    color: red;
+}
+
+#favouriteContainer #favouriteCloser i:hover {
+    color: rgb(155, 14, 14);
+
+}
+
+
+
+/* <!-- -----------Contact Now-------------- --> */
+
+
+#contactSection {
+    scroll-margin-top: 130px;
+    width: 100%;
+}
+
+#contactSection>h1 {
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: -30px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 4px rgb(255, 255, 255);
+    width: fit-content;
+    padding: 5px 10px;
+    color: var(--bg-color-4);
+    border-radius: 10px 20px;
+    border-top: 2px solid var(--bg-color-4);
+    border-bottom: 2px solid var(--bg-color-4);
+    margin-bottom: 50px;
+}
+
+#contactSection main>article:nth-of-type(1) {
+
+    background-color: var(--bg-color-4);
+    padding: 20px;
+    border-radius: 20px;
+    width: 80%;
+    margin: 0 auto;
+    height: 300px;
+    box-shadow: var(--box-shadow-1);
+    transition: var(--transition-1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+#contactSection main>article:nth-of-type(1):hover {
+    box-shadow: var(--box-shadow-hover-2);
+
+}
+
+
+#contactSection main>article:nth-of-type(1) h4,
+#contactSection main>article:nth-of-type(1) h1 {
+    color: var(--text-light-4);
+    font-weight: bold;
+}
+
+#contactSection main>article:nth-of-type(1) p {
+    color: rgb(235, 230, 230);
+    width: 90%;
+    text-align: justify;
+}
+
+
+#contactSection main>article:nth-of-type(1) article:nth-of-type(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 2px solid white;
+    margin-right: 70px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow-2);
+    transition: var(--transition-1);
+}
+
+#contactSection main>article:nth-of-type(1) article:nth-of-type(2):hover {
+    box-shadow: var(--box-shadow-hover-1);
+
+}
+
+
+#contactSection main>article:nth-of-type(1) article:nth-of-type(2) p {
+    width: 60%;
+
+}
+
+#contactSection main>article:nth-of-type(1) a {
+    color: white;
+    text-decoration: none;
+}
+
+#contactSection main>article:nth-of-type(1) a:hover {
+    color: rgb(218, 215, 215);
+}
+
+
+#contactSection main>article:nth-of-type(1) a:nth-of-type(1) i {
+    color: var(--bg-color-3);
+}
+
+
+
+#contactSection main>article:nth-of-type(1) a:nth-of-type(2) i {
+    color: rgb(35, 218, 19);
+}
+
+
+#contactSection main>article:nth-of-type(1) a:nth-of-type(3) i {
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+/*--------------- About section-------------- */
+
+
+#aboutSecion {
+    scroll-margin-top: 99px;
+    margin: 50px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+#aboutSect {
+    scroll-margin-top: 99px;
+    text-align: center;
+    margin-bottom: -30px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 4px rgb(255, 255, 255);
+    width: fit-content;
+    padding: 5px 10px;
+    color: red;
+    border-radius: 10px 20px;
+    margin: 0% auto;
+}
+
+
+
+
+#aboutSecion section {
+    background-color: red;
+    flex-basis: 80%;
+    padding: 20px;
+    border-radius: 20px;
+    height: 400px;
+    box-shadow: 0px 0px 15px rgb(255, 0, 0);
+    transition: var(--transition-1);
+}
+
+#aboutSecion section:hover {
+    box-shadow: 0px 0px 15px 6px rgb(255, 0, 0);
+}
+
+#aboutSecion>main {
+
+    scroll-margin-top: 99px;
+    /* text-align: center; */
+    margin-bottom: -30px;
+    background-color: white;
+    box-shadow: 0px 0px 15px 4px rgb(255, 255, 255);
+    width: fit-content;
+    padding: 5px 10px;
+    color: red;
+    border-radius: 10px 20px;
+    margin: 0% auto;
+    height: 400px;
+    transition: var(--transition-1);
+}
+
+
+#aboutSecion>main:hover {
+    box-shadow: 0px 0px 15px 6px rgb(255, 255, 255);
+    transform: scale(1.03);
+}
+
+
+#aboutSecion>main p {
+    color: rgb(0, 0, 0);
+}
+
+
+
+
+#aboutSecion section article:nth-of-type(1) h1,
+#aboutSecion section article:nth-of-type(1) h2,
+#aboutSecion section article:nth-of-type(1) div h4 {
+    color: white;
+    font-weight: bold;
+}
+
+#aboutSecion section article:nth-of-type(1) p {
+    color: rgb(231, 224, 224);
+}
+
+
+#aboutSecion section article:nth-of-type(1) div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+#aboutSecion section article:nth-of-type(1) div aside:nth-of-type(2) {
+    margin-top: 50px;
+}
+
+#aboutSecion section article:nth-of-type(1) div aside:nth-of-type(4) {
+    margin-top: 30px;
+}
+
+
+/* ---------------Footer Section------------- */
+
+#footerSect {
+    width: 100%;
+    margin-top: 80px;
+    border-top: 2px solid black;
+    box-shadow: 0px -13px 15px rgba(0, 0, 0, 0.336);
+}
+
+#footerSect p {
+    text-align: center;
+}
+
+
+
+/* --------------Fade Section--------------- */
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s linear;
+}
+
+
+.fade-section.show {
+    opacity: 1;
+    transform: translateY(0px);
+}

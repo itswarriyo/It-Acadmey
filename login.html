@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login Now</title>
+    <link rel="icon" href="./Img Container/it8.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="L.S.O.css">
+</head>
+
+<body>
+
+    <button class="goBack"> <a href="index.html">GO Back</a></button>
+    <!---------------Login Form--------------->
+
+    <main id="mainLogin" class="fade-section">
+        <h1>Login Now</h1>
+        <p>Enter your username and password to access your account.</p>
+
+        <form id="myFormLogin">
+            <div>
+                <label for="lUserName">Enter Username </label>
+                <input type="text" id="lUserName" placeholder="Enter Username,,,,">
+                <p style="color: rgb(216, 216, 216); margin: 10px 0px 20px 0px; font-weight: bold;" id="errorUL"></p>
+            </div>
+
+            <div>
+                <label for="lPass">Enter password </label>
+                <aside id="asidePass">
+                    <input type="password" id="lPass" placeholder="Enter password,,,,">
+                    <p style="color: rgb(224, 224, 224); font-weight: bold;" id="errorPL"></p>
+
+                    <span onclick="lPass()" id="lShowPass"> <i class="fa-solid fa-eye"></i> </span>
+                </aside>
+
+            </div>
+
+            <h5 onclick="forgetpassword()">Forget password ?</h5>
+
+            <footer>
+                <button type="button" onclick="checkformLogin()"> Login Now </button><button><a
+                        style="text-decoration: none;" href="Sigin-up-form.html">Register Now</a></button>
+            </footer>
+
+        </form>
+    </main>
+
+    <!----------------Forget password-------------- -->
+
+    <aside id="forgPass">
+        <form id="forgForm" class="fade-section">
+            <h2>Forget password</h2>
+
+            <label for="fEmail">Enter email</label>
+            <input type="email" placeholder="Enter your mail,,,," id="fEmail">
+
+            <p id="ferror"> </p>
+
+            <label for="fOtp">Enter otp</label>
+            <div>
+                <input class="otp" id="fOtp" type="text" maxlength="1">
+                <input class="otp" type="text" maxlength="1">
+                <input class="otp" type="text" maxlength="1">
+                <input class="otp" type="text" maxlength="1">
+            </div>
+
+            <button type="button" onclick="verifyForg()">Verify Now</button>
+            <button type="button" onclick="gobackff()">Exit Now</button>
+
+        </form>
+
+    </aside>
+
+    <script src="L.S.O.js"></script>
+</body>
+
+</html>

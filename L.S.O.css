@@ -1,0 +1,409 @@
+/*-------------------- Login Css----------------- */
+body::-webkit-scrollbar {
+    width: 5px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: rgb(228, 0, 0);
+}
+
+
+
+body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+
+body {
+    margin: 0px;
+    padding: 0px;
+    overflow: auto;
+    overflow-x: hidden;
+    background-color: rgb(0, 0, 0);
+
+}
+
+#mainLogin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 85vh;
+    font-family: sans-serif;
+
+}
+
+#mainLogin h1 {
+    margin-bottom: 1px;
+    color: white;
+}
+
+
+#mainLogin p {
+    color: rgb(172, 172, 172);
+    margin-bottom: 35px;
+}
+
+
+#mainLogin form {
+    background-color: red;
+    padding: 40px 40px;
+    border-radius: 40px 10px;
+    box-shadow: 0px 0px 15px rgb(66, 66, 66);
+}
+
+#mainLogin form div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#mainLogin form div label {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#mainLogin form div input {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 7px 10px;
+    font-size: 14px;
+    width: 250px;
+    border-radius: 10px;
+    border: 4px solid transparent;
+    outline: none;
+    transition: all 0.5s linear;
+}
+
+#mainLogin form div #asidePass {
+    position: relative;
+}
+
+#lShowPass {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+}
+
+#asidePass #lShowPass i {
+    font-size: 12px;
+}
+
+
+#mainLogin form div input:hover {
+    border: 4px solid rgba(184, 3, 3, 0.836);
+}
+
+
+#mainLogin form div input:focus {
+    border: 4px solid rgba(184, 3, 3, 0.836);
+}
+
+#mainLogin form h5 {
+    color: white;
+    margin-top: -0px;
+    cursor: pointer;
+}
+
+#mainLogin form footer button a {
+    color: black;
+    transition: all 0.3s linear;
+
+}
+
+
+#mainLogin form footer button a:hover {
+    color: rgb(255, 255, 255);
+}
+
+#mainLogin form footer button {
+    padding: 10px 20px;
+    /* border-radius: 10px; */
+    background-color: rgb(255, 255, 255);
+    border: 2px solid transparent;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s linear;
+}
+
+#mainLogin form footer button:hover {
+    border-radius: 10px;
+    background-color: rgb(189, 4, 4);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(255, 0, 0);
+}
+
+
+#mainLogin form footer button:nth-of-type(1) {
+    margin-right: 10px;
+}
+
+#mainLogin form footer button:nth-of-type(1):hover {
+    background-color: red;
+    color: white;
+    border: 2px solid white;
+}
+
+
+/*--------- Eeror show----------- */
+
+#errorUL,
+#errorPL {
+    animation: errorl 1s ease forwards infinite;
+}
+
+@keyframes errorl {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/*------------- Go back------------- */
+.goBack {
+    margin: 10px 0px 0px 20px;
+    border: none;
+    background-color: red;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.goBack:hover {
+    background-color: rgb(175, 3, 3);
+    cursor: pointer;
+}
+
+.goBack a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+/* // --------------Fade Section-------------------*/
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(-60px);
+    transition: all 0.7s linear;
+}
+
+.fade-section.show {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+
+
+/*----------------- Forget Passs --------------------*/
+
+
+#forgPass {
+    z-index: 9999;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.808);
+    top: 0px;
+    width: 100%;
+    height: 110vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#forgPass.forgPass-show {
+    display: flex;
+}
+
+#forgPass #forgForm {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    padding: 20px;
+    border-radius: 20px;
+    border: 14px groove red;
+}
+
+#forgPass #forgForm h2 {
+    margin: 10px auto 20px auto;
+    background-color: brown;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+#forgPass #forgForm label {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+#forgPass #forgForm input {
+    padding: 5px 10px;
+    /* border-radius: 5px; */
+}
+
+#forgPass #forgForm>div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#forgPass #forgForm>div input {
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+#forgPass #forgForm button {
+    margin-top: 10px;
+    padding: 5px 10px;
+}
+
+
+#forgPass #forgForm button:hover {
+    background-color: red;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+#forgPass #forgForm #ferror {
+    color: red;
+    font-weight: bold;
+    animation: errorl 1s ease forwards infinite;
+
+}
+
+
+
+
+
+/* -----------------Sigin Up Form----------------------- */
+
+#mainReg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+}
+
+#mainReg h1 {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    margin-bottom: 3px;
+    margin-top: 50px;
+}
+
+#mainReg p {
+    color: rgb(190, 190, 190);
+    margin-bottom: 20px;
+}
+
+#mainReg #regform {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(238, 0, 0);
+    width: 22%;
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+
+#mainReg #regform #otpdev {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#mainReg #regform #otpdev input {
+    width: 20px;
+    height: 20px;
+}
+
+#mainReg #regform label {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#mainReg #regform input,
+#mainReg #regform select {
+    border: 2px solid gray;
+    padding: 5px 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    width: 94%;
+}
+
+
+#mainReg #regform select::-webkit-scrollbar {
+    width: 10px;
+}
+
+#mainReg #regform select::-webkit-scrollbar-thumb {
+    background: rgb(179, 178, 178);
+}
+
+
+
+#mainReg #regform select::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+#mainReg #regform #sBtn {
+    padding: 5px 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+#mainReg #regform #sBtn:hover {
+    background-color: rgb(121, 33, 33);
+    color: white;
+    border: 2px solid transparent;
+}
+
+
+#mainReg #regform #sHBtn {
+    width: fit-content;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#mainReg #serror {
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+    /* background-color: white; */
+    border-radius: 10px;
+    padding: 5px 10px;
+    position: fixed;
+    z-index: 999;
+    top: 6px;
+}
+
+#mainReg #serror {
+    animation: errorl 2.5s ease forwards infinite;
+}
